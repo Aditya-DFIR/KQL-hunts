@@ -1,1 +1,1 @@
-A modular repository of Kusto Query Language (KQL) detection and threat hunting queries designed to uncover adversary Tactics, Techniques, and Procedures (TTPs) across Microsoft Entra ID, Microsoft 365, Azure Infrastructure, and Third-Party SaaS environments.
+My collection of Kusto Query Language (KQL) queries used to uncover adversary Tactics, Techniques, and Procedures (TTPs) across endpoints, networks, and cloud platforms.
